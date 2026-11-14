@@ -20,7 +20,7 @@ I build and own the agent platform and the LLM layer behind **AskNeedl**, Needl'
 - **LLM infrastructure** &mdash; a single typed layer over OpenAI, Azure OpenAI, Gemini and Claude, with fallback chains, type-based retries and per-call cost tracking, used by every service that talks to a model.
 - **Text-to-SQL agents** over PostgreSQL and Snowflake, hardened with an LLM input guard, read-only checks and permitted-table lists, and gated by nightly recall and false-positive thresholds.
 - **Evals as a ship gate** &mdash; LLM graders, golden datasets and regression runs on every agent change; customer-reported failures become test cases.
-- **AI-native engineering** &mdash; the team's Claude Code skills for deploys, daily alert triage and agent-session debugging, so coding agents are first-class tools rather than autocomplete.
+- **Coding agents for the team** &mdash; Claude Code skills for deploys, daily alert triage and agent-session debugging.
 
 Most of this lives in Needl's private org, on my work account [aks-71](https://github.com/aks-71).
 
