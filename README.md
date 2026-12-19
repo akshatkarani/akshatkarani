@@ -1,7 +1,7 @@
 <h1 align="center">Akshat Karani</h1>
 
 <p align="center">
-  Senior ML Engineer at <a href="https://needl.ai">Needl.ai</a> &middot; Mumbai<br>
+  Senior Applied AI Engineer at <a href="https://needl.ai">Needl.ai</a> &middot; Mumbai<br>
   <sub>agent harnesses &middot; evals &middot; LLM infrastructure</sub>
 </p>
 
