@@ -12,13 +12,13 @@
   <a href="mailto:akshatkarani@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-akshatkarani%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
-I build and own the agent platform and the LLM layer behind **AskNeedl**, Needl's answer engine for financial and enterprise data. Five years at Needl, from data connectors and retrieval infrastructure to production LLM agents that run both chat (typically under a minute) and 10–20-minute due-diligence reports. I studied Computer Science and Engineering at IIT Dharwad.
+I build and own the agent platform and the LLM layer behind **AskNeedl**, Needl's answer engine for financial and enterprise data. Five years at Needl, from data connectors and retrieval infrastructure to production LLM agents that run both multi-step research chat (typically under a minute) and 10–20-minute due-diligence reports. I studied Computer Science and Engineering at IIT Dharwad.
 
 ## What I build
 
 - **Agent harness:** config-driven agents over a shared tool registry; skills that load business context and tool playbooks only when needed; tool-call budgets; per-fragment citations with quote validation; Langfuse tracing across every service. One loop, from interactive chat to long-running report orchestrations.
 - **LLM infrastructure:** a single typed layer over OpenAI, Azure OpenAI, Gemini and Claude, with fallback chains, type-based retries and per-call cost tracking, used across Needl's services.
-- **Text-to-SQL agents** over PostgreSQL and Snowflake, hardened with an LLM input guard, read-only checks and permitted-table lists. The first went live for a customer 8 weeks after kick-off and cut their manual reporting by over 70%.
+- **Text-to-SQL agents** over PostgreSQL and Snowflake, hardened with an LLM input guard, read-only checks and table allow-lists. The first went live for a customer 8 weeks after kick-off and cut their manual reporting by over 70%.
 - **Evals:** LLM graders, golden datasets and regression tests for agent changes; customer-reported failures become test cases.
 - **Coding agents for the team:** Claude Code skills for deploys, daily alert triage and agent-session debugging.
 
