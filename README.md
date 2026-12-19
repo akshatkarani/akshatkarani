@@ -2,7 +2,7 @@
 
 <p align="center">
   Senior Applied AI Engineer at <a href="https://needl.ai">Needl.ai</a> &middot; Mumbai<br>
-  <sub>agent harnesses &middot; evals &middot; LLM infrastructure</sub>
+  <sub>AI agents &middot; RAG &middot; evals &middot; LLM infrastructure</sub>
 </p>
 
 <p align="center">
@@ -12,15 +12,15 @@
   <a href="mailto:akshatkarani@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-akshatkarani%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
-I build and own the agent platform and the LLM layer behind **AskNeedl**, Needl's answer engine for financial and enterprise data. Five years at Needl, from data connectors and retrieval infrastructure to production LLM agents that run both sub-minute chat and twenty-minute due-diligence reports. I studied Computer Science and Engineering at IIT Dharwad.
+I build and own the agent platform and the LLM layer behind **AskNeedl**, Needl's answer engine for financial and enterprise data. Five years at Needl, from data connectors and retrieval infrastructure to production LLM agents that run both chat (typically under a minute) and 10–20-minute due-diligence reports. I studied Computer Science and Engineering at IIT Dharwad.
 
 ## What I build
 
-- **Agent harness** &mdash; config-driven agents over a shared tool registry; skills that load business context and tool playbooks only when needed; tool-call budgets; per-fragment citations with quote validation; Langfuse tracing across every service. One loop, from interactive chat to long-running report orchestrations.
-- **LLM infrastructure** &mdash; a single typed layer over OpenAI, Azure OpenAI, Gemini and Claude, with fallback chains, type-based retries and per-call cost tracking, used by every service that talks to a model.
-- **Text-to-SQL agents** over PostgreSQL and Snowflake, hardened with an LLM input guard, read-only checks and permitted-table lists, and gated by nightly recall and false-positive thresholds.
-- **Evals as a ship gate** &mdash; LLM graders, golden datasets and regression runs on every agent change; customer-reported failures become test cases.
-- **Coding agents for the team** &mdash; Claude Code skills for deploys, daily alert triage and agent-session debugging.
+- **Agent harness:** config-driven agents over a shared tool registry; skills that load business context and tool playbooks only when needed; tool-call budgets; per-fragment citations with quote validation; Langfuse tracing across every service. One loop, from interactive chat to long-running report orchestrations.
+- **LLM infrastructure:** a single typed layer over OpenAI, Azure OpenAI, Gemini and Claude, with fallback chains, type-based retries and per-call cost tracking, used across Needl's services.
+- **Text-to-SQL agents** over PostgreSQL and Snowflake, hardened with an LLM input guard, read-only checks and permitted-table lists. The first went live for a customer 8 weeks after kick-off and cut their manual reporting by over 70%.
+- **Evals:** LLM graders, golden datasets and regression tests for agent changes; customer-reported failures become test cases.
+- **Coding agents for the team:** Claude Code skills for deploys, daily alert triage and agent-session debugging.
 
 Most of this lives in Needl's private org, on my work account [aks-71](https://github.com/aks-71).
 
@@ -44,4 +44,4 @@ Most of this lives in Needl's private org, on my work account [aks-71](https://g
 
 ## Open source
 
-- **Google Summer of Code 2019, [coala](https://github.com/coala/coala)** &mdash; reworked the action system so analysis plugins can define their own fixes and offer alternative patches. [Final report](https://github.com/coala/projects/blob/master/_reports/akshatkarani.md) and an [eight-part log](https://akshatkarani.github.io/#writing).
+- **Google Summer of Code 2019, [coala](https://github.com/coala/coala):** reworked the action system so analysis plugins can define their own fixes and offer alternative patches. [Final report](https://github.com/coala/projects/blob/master/_reports/akshatkarani.md) and an [eight-part log](https://akshatkarani.github.io/#writing).
