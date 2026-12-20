@@ -2,7 +2,7 @@
 
 <p align="center">
   Senior Applied AI Engineer at <a href="https://needl.ai">Needl.ai</a> &middot; Mumbai<br>
-  <sub>AI agents &middot; RAG &middot; evals &middot; LLM infrastructure</sub>
+  <sub>AI agents &middot; evals &middot; LLM infrastructure &middot; search</sub>
 </p>
 
 <p align="center">
@@ -12,15 +12,16 @@
   <a href="mailto:akshatkarani@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-akshatkarani%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
-I build and own the agent platform and the LLM layer behind **AskNeedl**, Needl's answer engine for financial and enterprise data. Five years at Needl, from data connectors and retrieval infrastructure to production LLM agents that run both multi-step research chat (typically under a minute) and 10–20-minute due-diligence reports. I studied Computer Science and Engineering at IIT Dharwad.
+I build and own the agent platform and the LLM layer at **Needl.ai**, which runs AI agents over financial and enterprise data. I've spent five years at Needl: data connectors first, then search and retrieval, and now production LLM agents. They usually answer research chat in under a minute and run due-diligence reports that take 10 to 20 minutes. I studied Computer Science and Engineering at IIT Dharwad.
 
 ## What I build
 
-- **Agent harness:** config-driven agents over a shared tool registry; skills that load business context and tool playbooks only when needed; tool-call budgets; per-fragment citations with quote validation; Langfuse tracing across every service. One loop, from interactive chat to long-running report orchestrations.
-- **LLM infrastructure:** a single typed layer over OpenAI, Azure OpenAI, Gemini and Claude, with fallback chains, type-based retries and per-call cost tracking, used across Needl's services.
-- **Text-to-SQL agents** over PostgreSQL and Snowflake, hardened with an LLM input guard, read-only checks and table allow-lists. The first went live for a customer 8 weeks after kick-off and cut their manual reporting by over 70%.
-- **Evals:** LLM graders, golden datasets and regression tests for agent changes; customer-reported failures become test cases.
-- **Coding agents for the team:** Claude Code skills for deploys, daily alert triage and agent-session debugging.
+- **Agent harness:** each agent is a YAML config over a shared tool registry, with skills that load business context only when needed and budgets that stop runaway tool calls. Citations point to checked quotes, and every run is traced in Langfuse.
+- **LLM gateway:** one typed interface over OpenAI, Azure OpenAI, Gemini and Claude that Needl's services call through, with fallback chains, retry classification and per-call cost tracking.
+- **Search and relevance:** Elasticsearch over terabytes of filings, earnings calls and regulator data, and fine-tuned cross-encoder rerankers that decide which passages reach the LLM.
+- **Text-to-SQL agents** over PostgreSQL and Snowflake, secured in layers: an LLM input guard, read-only checks and table allow-lists. The first went live for a customer 8 weeks after kick-off and cut their manual reporting by over 70%.
+- **Evals:** pre-release regression gates for agent changes, graded by an LLM rubric and rule-based checks. Customer-reported failures become test cases.
+- **Coding agents for the team:** a headless Claude Code agent that triages production alerts every day, and shared skills for deploys and debugging agent runs.
 
 Most of this lives in Needl's private org, on my work account [aks-71](https://github.com/aks-71).
 
@@ -29,17 +30,12 @@ Most of this lives in Needl's private org, on my work account [aks-71](https://g
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white">
   <img alt="Langfuse" src="https://img.shields.io/badge/Langfuse-000000?style=flat-square">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white">
   <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white">
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
   <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white">
   <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square">
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 </p>
 
 ## Open source
