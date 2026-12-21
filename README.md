@@ -18,6 +18,7 @@ I build and own the agent platform and the LLM layer at **Needl.ai**, which runs
 
 - **Agent harness:** each agent is a YAML config over a shared tool registry, with skills that load business context only when needed and budgets that stop runaway tool calls. Citations point to checked quotes, and every run is traced in Langfuse.
 - **LLM gateway:** one typed interface over OpenAI, Azure OpenAI, Gemini and Claude that Needl's services call through, with fallback chains, retry classification and per-call cost tracking.
+- **RAG answer engine:** main engineer until mid-2025. It served 27,000 users at a Big Four firm, and I added multi-step search that plans parallel tool calls.
 - **Search and relevance:** Elasticsearch over terabytes of filings, earnings calls and regulator data, and fine-tuned cross-encoder rerankers that decide which passages reach the LLM.
 - **Text-to-SQL agents** over PostgreSQL and Snowflake, secured in layers: an LLM input guard, read-only checks and table allow-lists. The first went live for a customer 8 weeks after kick-off and cut their manual reporting by over 70%.
 - **Evals:** pre-release regression gates for agent changes, graded by an LLM rubric and rule-based checks. Customer-reported failures become test cases.
